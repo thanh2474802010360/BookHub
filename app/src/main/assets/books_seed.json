@@ -1,0 +1,322 @@
+[
+  {
+    "id": 1342,
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "category": "Văn học",
+    "priceVnd": 149000,
+    "description": "Pride and Prejudice — tác phẩm của Jane Austen. Dữ liệu sách công khai từ Project Gutenberg. Giá bán trong BookHub là giá mô phỏng phục vụ đồ án.",
+    "imageUrl": "https://www.gutenberg.org/cache/epub/1342/pg1342.cover.medium.jpg",
+    "active": true
+  },
+  {
+    "id": 84,
+    "title": "Frankenstein",
+    "author": "Mary Shelley",
+    "category": "Khoa học viễn tưởng",
+    "priceVnd": 49000,
+    "description": "Frankenstein — tác phẩm của Mary Shelley. Dữ liệu sách công khai từ Project Gutenberg. Giá bán trong BookHub là giá mô phỏng phục vụ đồ án.",
+    "imageUrl": "https://www.gutenberg.org/cache/epub/84/pg84.cover.medium.jpg",
+    "active": true
+  },
+  {
+    "id": 11,
+    "title": "Alice’s Adventures in Wonderland",
+    "author": "Lewis Carroll",
+    "category": "Thiếu nhi",
+    "priceVnd": 159000,
+    "description": "Alice’s Adventures in Wonderland — tác phẩm của Lewis Carroll. Dữ liệu sách công khai từ Project Gutenberg. Giá bán trong BookHub là giá mô phỏng phục vụ đồ án.",
+    "imageUrl": "https://www.gutenberg.org/cache/epub/11/pg11.cover.medium.jpg",
+    "active": true
+  },
+  {
+    "id": 1661,
+    "title": "The Adventures of Sherlock Holmes",
+    "author": "Arthur Conan Doyle",
+    "category": "Trinh thám",
+    "priceVnd": 99000,
+    "description": "The Adventures of Sherlock Holmes — tác phẩm của Arthur Conan Doyle. Dữ liệu sách công khai từ Project Gutenberg. Giá bán trong BookHub là giá mô phỏng phục vụ đồ án.",
+    "imageUrl": "https://www.gutenberg.org/cache/epub/1661/pg1661.cover.medium.jpg",
+    "active": true
+  },
+  {
+    "id": 2701,
+    "title": "Moby Dick",
+    "author": "Herman Melville",
+    "category": "Văn học",
+    "priceVnd": 59000,
+    "description": "Moby Dick — tác phẩm của Herman Melville. Dữ liệu sách công khai từ Project Gutenberg. Giá bán trong BookHub là giá mô phỏng phục vụ đồ án.",
+    "imageUrl": "https://www.gutenberg.org/cache/epub/2701/pg2701.cover.medium.jpg",
+    "active": true
+  },
+  {
+    "id": 345,
+    "title": "Dracula",
+    "author": "Bram Stoker",
+    "category": "Văn học",
+    "priceVnd": 139000,
+    "description": "Dracula — tác phẩm của Bram Stoker. Dữ liệu sách công khai từ Project Gutenberg. Giá bán trong BookHub là giá mô phỏng phục vụ đồ án.",
+    "imageUrl": "https://www.gutenberg.org/cache/epub/345/pg345.cover.medium.jpg",
+    "active": true
+  },
+  {
+    "id": 98,
+    "title": "A Tale of Two Cities",
+    "author": "Charles Dickens",
+    "category": "Văn học",
+    "priceVnd": 69000,
+    "description": "A Tale of Two Cities — tác phẩm của Charles Dickens. Dữ liệu sách công khai từ Project Gutenberg. Giá bán trong BookHub là giá mô phỏng phục vụ đồ án.",
+    "imageUrl": "https://www.gutenberg.org/cache/epub/98/pg98.cover.medium.jpg",
+    "active": true
+  },
+  {
+    "id": 76,
+    "title": "Adventures of Huckleberry Finn",
+    "author": "Mark Twain",
+    "category": "Văn học",
+    "priceVnd": 89000,
+    "description": "Adventures of Huckleberry Finn — tác phẩm của Mark Twain. Dữ liệu sách công khai từ Project Gutenberg. Giá bán trong BookHub là giá mô phỏng phục vụ đồ án.",
+    "imageUrl": "https://www.gutenberg.org/cache/epub/76/pg76.cover.medium.jpg",
+    "active": true
+  },
+  {
+    "id": 74,
+    "title": "The Adventures of Tom Sawyer",
+    "author": "Mark Twain",
+    "category": "Thiếu nhi",
+    "priceVnd": 69000,
+    "description": "The Adventures of Tom Sawyer — tác phẩm của Mark Twain. Dữ liệu sách công khai từ Project Gutenberg. Giá bán trong BookHub là giá mô phỏng phục vụ đồ án.",
+    "imageUrl": "https://www.gutenberg.org/cache/epub/74/pg74.cover.medium.jpg",
+    "active": true
+  },
+  {
+    "id": 174,
+    "title": "The Picture of Dorian Gray",
+    "author": "Oscar Wilde",
+    "category": "Văn học",
+    "priceVnd": 109000,
+    "description": "The Picture of Dorian Gray — tác phẩm của Oscar Wilde. Dữ liệu sách công khai từ Project Gutenberg. Giá bán trong BookHub là giá mô phỏng phục vụ đồ án.",
+    "imageUrl": "https://www.gutenberg.org/cache/epub/174/pg174.cover.medium.jpg",
+    "active": true
+  },
+  {
+    "id": 120,
+    "title": "Treasure Island",
+    "author": "Robert Louis Stevenson",
+    "category": "Văn học",
+    "priceVnd": 49000,
+    "description": "Treasure Island — tác phẩm của Robert Louis Stevenson. Dữ liệu sách công khai từ Project Gutenberg. Giá bán trong BookHub là giá mô phỏng phục vụ đồ án.",
+    "imageUrl": "https://www.gutenberg.org/cache/epub/120/pg120.cover.medium.jpg",
+    "active": true
+  },
+  {
+    "id": 1400,
+    "title": "Great Expectations",
+    "author": "Charles Dickens",
+    "category": "Văn học",
+    "priceVnd": 129000,
+    "description": "Great Expectations — tác phẩm của Charles Dickens. Dữ liệu sách công khai từ Project Gutenberg. Giá bán trong BookHub là giá mô phỏng phục vụ đồ án.",
+    "imageUrl": "https://www.gutenberg.org/cache/epub/1400/pg1400.cover.medium.jpg",
+    "active": true
+  },
+  {
+    "id": 158,
+    "title": "Emma",
+    "author": "Jane Austen",
+    "category": "Văn học",
+    "priceVnd": 69000,
+    "description": "Emma — tác phẩm của Jane Austen. Dữ liệu sách công khai từ Project Gutenberg. Giá bán trong BookHub là giá mô phỏng phục vụ đồ án.",
+    "imageUrl": "https://www.gutenberg.org/cache/epub/158/pg158.cover.medium.jpg",
+    "active": true
+  },
+  {
+    "id": 161,
+    "title": "Sense and Sensibility",
+    "author": "Jane Austen",
+    "category": "Văn học",
+    "priceVnd": 99000,
+    "description": "Sense and Sensibility — tác phẩm của Jane Austen. Dữ liệu sách công khai từ Project Gutenberg. Giá bán trong BookHub là giá mô phỏng phục vụ đồ án.",
+    "imageUrl": "https://www.gutenberg.org/cache/epub/161/pg161.cover.medium.jpg",
+    "active": true
+  },
+  {
+    "id": 1260,
+    "title": "Jane Eyre",
+    "author": "Charlotte Brontë",
+    "category": "Văn học",
+    "priceVnd": 49000,
+    "description": "Jane Eyre — tác phẩm của Charlotte Brontë. Dữ liệu sách công khai từ Project Gutenberg. Giá bán trong BookHub là giá mô phỏng phục vụ đồ án.",
+    "imageUrl": "https://www.gutenberg.org/cache/epub/1260/pg1260.cover.medium.jpg",
+    "active": true
+  },
+  {
+    "id": 768,
+    "title": "Wuthering Heights",
+    "author": "Emily Brontë",
+    "category": "Văn học",
+    "priceVnd": 49000,
+    "description": "Wuthering Heights — tác phẩm của Emily Brontë. Dữ liệu sách công khai từ Project Gutenberg. Giá bán trong BookHub là giá mô phỏng phục vụ đồ án.",
+    "imageUrl": "https://www.gutenberg.org/cache/epub/768/pg768.cover.medium.jpg",
+    "active": true
+  },
+  {
+    "id": 2591,
+    "title": "Grimms’ Fairy Tales",
+    "author": "Jacob Grimm and Wilhelm Grimm",
+    "category": "Thiếu nhi",
+    "priceVnd": 159000,
+    "description": "Grimms’ Fairy Tales — tác phẩm của Jacob Grimm and Wilhelm Grimm. Dữ liệu sách công khai từ Project Gutenberg. Giá bán trong BookHub là giá mô phỏng phục vụ đồ án.",
+    "imageUrl": "https://www.gutenberg.org/cache/epub/2591/pg2591.cover.medium.jpg",
+    "active": true
+  },
+  {
+    "id": 1952,
+    "title": "The Yellow Wallpaper",
+    "author": "Charlotte Perkins Gilman",
+    "category": "Văn học",
+    "priceVnd": 129000,
+    "description": "The Yellow Wallpaper — tác phẩm của Charlotte Perkins Gilman. Dữ liệu sách công khai từ Project Gutenberg. Giá bán trong BookHub là giá mô phỏng phục vụ đồ án.",
+    "imageUrl": "https://www.gutenberg.org/cache/epub/1952/pg1952.cover.medium.jpg",
+    "active": true
+  },
+  {
+    "id": 5200,
+    "title": "Metamorphosis",
+    "author": "Franz Kafka",
+    "category": "Văn học",
+    "priceVnd": 89000,
+    "description": "Metamorphosis — tác phẩm của Franz Kafka. Dữ liệu sách công khai từ Project Gutenberg. Giá bán trong BookHub là giá mô phỏng phục vụ đồ án.",
+    "imageUrl": "https://www.gutenberg.org/cache/epub/5200/pg5200.cover.medium.jpg",
+    "active": true
+  },
+  {
+    "id": 4300,
+    "title": "Ulysses",
+    "author": "James Joyce",
+    "category": "Văn học",
+    "priceVnd": 89000,
+    "description": "Ulysses — tác phẩm của James Joyce. Dữ liệu sách công khai từ Project Gutenberg. Giá bán trong BookHub là giá mô phỏng phục vụ đồ án.",
+    "imageUrl": "https://www.gutenberg.org/cache/epub/4300/pg4300.cover.medium.jpg",
+    "active": true
+  },
+  {
+    "id": 2600,
+    "title": "War and Peace",
+    "author": "Leo Tolstoy",
+    "category": "Văn học",
+    "priceVnd": 129000,
+    "description": "War and Peace — tác phẩm của Leo Tolstoy. Dữ liệu sách công khai từ Project Gutenberg. Giá bán trong BookHub là giá mô phỏng phục vụ đồ án.",
+    "imageUrl": "https://www.gutenberg.org/cache/epub/2600/pg2600.cover.medium.jpg",
+    "active": true
+  },
+  {
+    "id": 2554,
+    "title": "Crime and Punishment",
+    "author": "Fyodor Dostoyevsky",
+    "category": "Văn học",
+    "priceVnd": 149000,
+    "description": "Crime and Punishment — tác phẩm của Fyodor Dostoyevsky. Dữ liệu sách công khai từ Project Gutenberg. Giá bán trong BookHub là giá mô phỏng phục vụ đồ án.",
+    "imageUrl": "https://www.gutenberg.org/cache/epub/2554/pg2554.cover.medium.jpg",
+    "active": true
+  },
+  {
+    "id": 1184,
+    "title": "The Count of Monte Cristo",
+    "author": "Alexandre Dumas",
+    "category": "Văn học",
+    "priceVnd": 129000,
+    "description": "The Count of Monte Cristo — tác phẩm của Alexandre Dumas. Dữ liệu sách công khai từ Project Gutenberg. Giá bán trong BookHub là giá mô phỏng phục vụ đồ án.",
+    "imageUrl": "https://www.gutenberg.org/cache/epub/1184/pg1184.cover.medium.jpg",
+    "active": true
+  },
+  {
+    "id": 1232,
+    "title": "The Prince",
+    "author": "Niccolò Machiavelli",
+    "category": "Triết học",
+    "priceVnd": 129000,
+    "description": "The Prince — tác phẩm của Niccolò Machiavelli. Dữ liệu sách công khai từ Project Gutenberg. Giá bán trong BookHub là giá mô phỏng phục vụ đồ án.",
+    "imageUrl": "https://www.gutenberg.org/cache/epub/1232/pg1232.cover.medium.jpg",
+    "active": true
+  },
+  {
+    "id": 1497,
+    "title": "The Republic",
+    "author": "Plato",
+    "category": "Triết học",
+    "priceVnd": 139000,
+    "description": "The Republic — tác phẩm của Plato. Dữ liệu sách công khai từ Project Gutenberg. Giá bán trong BookHub là giá mô phỏng phục vụ đồ án.",
+    "imageUrl": "https://www.gutenberg.org/cache/epub/1497/pg1497.cover.medium.jpg",
+    "active": true
+  },
+  {
+    "id": 6130,
+    "title": "The Iliad",
+    "author": "Homer",
+    "category": "Văn học",
+    "priceVnd": 149000,
+    "description": "The Iliad — tác phẩm của Homer. Dữ liệu sách công khai từ Project Gutenberg. Giá bán trong BookHub là giá mô phỏng phục vụ đồ án.",
+    "imageUrl": "https://www.gutenberg.org/cache/epub/6130/pg6130.cover.medium.jpg",
+    "active": true
+  },
+  {
+    "id": 1727,
+    "title": "The Odyssey",
+    "author": "Homer",
+    "category": "Văn học",
+    "priceVnd": 159000,
+    "description": "The Odyssey — tác phẩm của Homer. Dữ liệu sách công khai từ Project Gutenberg. Giá bán trong BookHub là giá mô phỏng phục vụ đồ án.",
+    "imageUrl": "https://www.gutenberg.org/cache/epub/1727/pg1727.cover.medium.jpg",
+    "active": true
+  },
+  {
+    "id": 203,
+    "title": "Uncle Tom’s Cabin",
+    "author": "Harriet Beecher Stowe",
+    "category": "Văn học",
+    "priceVnd": 159000,
+    "description": "Uncle Tom’s Cabin — tác phẩm của Harriet Beecher Stowe. Dữ liệu sách công khai từ Project Gutenberg. Giá bán trong BookHub là giá mô phỏng phục vụ đồ án.",
+    "imageUrl": "https://www.gutenberg.org/cache/epub/203/pg203.cover.medium.jpg",
+    "active": true
+  },
+  {
+    "id": 514,
+    "title": "Little Women",
+    "author": "Louisa May Alcott",
+    "category": "Thiếu nhi",
+    "priceVnd": 149000,
+    "description": "Little Women — tác phẩm của Louisa May Alcott. Dữ liệu sách công khai từ Project Gutenberg. Giá bán trong BookHub là giá mô phỏng phục vụ đồ án.",
+    "imageUrl": "https://www.gutenberg.org/cache/epub/514/pg514.cover.medium.jpg",
+    "active": true
+  },
+  {
+    "id": 45,
+    "title": "Anne of Green Gables",
+    "author": "Lucy Maud Montgomery",
+    "category": "Thiếu nhi",
+    "priceVnd": 139000,
+    "description": "Anne of Green Gables — tác phẩm của Lucy Maud Montgomery. Dữ liệu sách công khai từ Project Gutenberg. Giá bán trong BookHub là giá mô phỏng phục vụ đồ án.",
+    "imageUrl": "https://www.gutenberg.org/cache/epub/45/pg45.cover.medium.jpg",
+    "active": true
+  },
+  {
+    "id": 35,
+    "title": "The Time Machine",
+    "author": "H. G. Wells",
+    "category": "Khoa học viễn tưởng",
+    "priceVnd": 159000,
+    "description": "The Time Machine — tác phẩm của H. G. Wells. Dữ liệu sách công khai từ Project Gutenberg. Giá bán trong BookHub là giá mô phỏng phục vụ đồ án.",
+    "imageUrl": "https://www.gutenberg.org/cache/epub/35/pg35.cover.medium.jpg",
+    "active": true
+  },
+  {
+    "id": 36,
+    "title": "The War of the Worlds",
+    "author": "H. G. Wells",
+    "category": "Khoa học viễn tưởng",
+    "priceVnd": 49000,
+    "description": "The War of the Worlds — tác phẩm của H. G. Wells. Dữ liệu sách công khai từ Project Gutenberg. Giá bán trong BookHub là giá mô phỏng phục vụ đồ án.",
+    "imageUrl": "https://www.gutenberg.org/cache/epub/36/pg36.cover.medium.jpg",
+    "active": true
+  }
+]

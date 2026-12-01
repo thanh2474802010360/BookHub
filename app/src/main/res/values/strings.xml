@@ -1,0 +1,87 @@
+<resources>
+    <string name="app_name">BookHub</string>
+
+    <!-- Thanh điều hướng dưới -->
+    <string name="nav_books">Sách</string>
+    <string name="nav_favorites">Yêu thích</string>
+    <string name="nav_cart">Giỏ hàng</string>
+    <string name="nav_profile">Cá nhân</string>
+    <string name="toolbar_demo">Chế độ demo</string>
+
+    <!-- Đăng nhập -->
+    <string name="auth_tagline">Khám phá những cuốn sách bạn yêu thích</string>
+    <string name="auth_unavailable">Đăng nhập hiện chưa khả dụng. Bạn có thể dùng thử ứng dụng.</string>
+    <string name="auth_email">Email</string>
+    <string name="auth_password">Mật khẩu</string>
+    <string name="auth_remember">Ghi nhớ email</string>
+    <string name="auth_login">Đăng nhập</string>
+    <string name="auth_register">Tạo tài khoản</string>
+    <string name="auth_reset">Quên mật khẩu?</string>
+    <string name="auth_demo">Trải nghiệm thử</string>
+
+    <!-- Danh sách sách -->
+    <string name="books_heading">Khám phá thư viện</string>
+    <string name="favorites_heading">Sách bạn yêu thích</string>
+    <string name="books_search_hint">Tìm tên sách hoặc tác giả</string>
+    <string name="books_category">Lọc thể loại</string>
+    <string name="books_refresh">Làm mới</string>
+    <string name="books_empty">Không tìm thấy sách phù hợp</string>
+    <string name="favorites_empty">Bạn chưa có sách yêu thích.\nMở một cuốn sách và bấm “Thêm vào yêu thích”.</string>
+    <string name="book_cover">Bìa sách</string>
+
+    <!-- Chi tiết sách -->
+    <string name="detail_add_favorite">Thêm vào yêu thích</string>
+    <string name="detail_remove_favorite">Bỏ khỏi yêu thích</string>
+    <string name="detail_add_cart">Thêm vào giỏ hàng</string>
+    <string name="detail_about">Giới thiệu</string>
+    <string name="detail_source">Nguồn sách: Project Gutenberg • Giá mô phỏng</string>
+
+    <!-- Giỏ hàng -->
+    <string name="cart_heading">Giỏ hàng của bạn</string>
+    <string name="cart_empty">Giỏ hàng đang trống. Hãy chọn một cuốn sách.</string>
+    <string name="cart_checkout">Tiếp tục đặt hàng</string>
+    <string name="cart_minus">−</string>
+    <string name="cart_plus">+</string>
+    <string name="cart_remove">Xóa</string>
+
+    <!-- Đặt hàng -->
+    <string name="checkout_heading">Xác nhận đặt hàng</string>
+    <string name="checkout_recipient_section">Thông tin người nhận</string>
+    <string name="checkout_recipient">Họ tên người nhận</string>
+    <string name="checkout_phone">Số điện thoại</string>
+    <string name="checkout_address">Địa chỉ nhận hàng</string>
+    <string name="checkout_order_section">Thông tin đơn hàng</string>
+    <string name="checkout_confirm">Xác nhận đặt hàng</string>
+    <string name="checkout_processing">Đang xử lý…</string>
+    <string name="checkout_checking">Đang kiểm tra giá và tạo đơn…</string>
+
+    <!-- Đơn hàng -->
+    <string name="orders_heading">Lịch sử đặt sách</string>
+    <string name="orders_empty">Bạn chưa có đơn hàng nào.</string>
+    <string name="order_detail_heading">Chi tiết đơn hàng</string>
+    <string name="order_confirmed">Đã xác nhận</string>
+    <string name="order_info_section">Thông tin đơn và người nhận</string>
+    <string name="order_items_section">Sách đã đặt</string>
+
+    <!-- Cá nhân -->
+    <string name="profile_heading">Góc cá nhân</string>
+    <string name="profile_mode_firebase">Tài khoản Firebase</string>
+    <string name="profile_mode_demo">Tài khoản demo (không đăng nhập)</string>
+    <string name="profile_orders">Lịch sử đơn hàng</string>
+    <string name="profile_logout">Đăng xuất</string>
+    <string name="profile_stats">%1$d sách yêu thích • %2$d đơn hàng\nTổng đã đặt: %3$s</string>
+    <string name="profile_about">Về BookHub 1.0</string>
+    <string name="profile_team">Phan Thanh Tùng — 2474802010537\nTrần Nguyễn Kỳ Vỹ — 2474802010450\nNgô Vinh Thành — 2474802010360</string>
+    <string name="profile_scope">Đồ án môn Lập trình ứng dụng di động</string>
+
+    <!-- Chuỗi có tham số -->
+    <string name="cart_line_price">%1$s / cuốn • %2$s</string>
+    <string name="quantity_value">%1$d</string>
+    <string name="order_short_id">Đơn #%1$s</string>
+    <string name="total_amount">Tổng cộng: %1$s</string>
+    <string name="checkout_item">%1$s × %2$d — %3$s</string>
+    <string name="checkout_summary">%1$s\n\nTổng: %2$s</string>
+    <string name="order_not_found">Không tìm thấy đơn thuộc tài khoản hiện tại</string>
+    <string name="order_info">Mã đơn: %1$s\nNgày đặt: %2$s\n\nNgười nhận: %3$s\nĐiện thoại: %4$s\nĐịa chỉ: %5$s</string>
+    <string name="order_item_info">%1$s\nSố lượng: %2$d • Đơn giá: %3$s\nThành tiền: %4$s</string>
+</resources>

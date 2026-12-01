@@ -1,0 +1,14 @@
+<resources>
+    <!-- Bảng màu dùng chung cho mọi màn hình -->
+    <color name="bh_background">#F6F8F7</color>
+    <color name="bh_surface">#FFFFFF</color>
+    <color name="bh_primary">#155E55</color>
+    <color name="bh_primary_dark">#104B44</color>
+    <color name="bh_primary_soft">#E4F2EA</color>
+    <color name="bh_accent">#C68539</color>
+    <color name="bh_text">#19362F</color>
+    <color name="bh_text_secondary">#68756F</color>
+    <color name="bh_text_body">#48574F</color>
+    <color name="bh_stroke">#E0E7E3</color>
+    <color name="bh_cover_bg">#EEF2EF</color>
+</resources>

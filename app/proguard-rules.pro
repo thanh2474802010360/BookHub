@@ -1,0 +1,2 @@
+-keepattributes Signature
+-keep class vn.edu.vlu.bookhub.data.remote.** { *; }

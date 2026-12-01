@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1001225593462",
+    "project_id": "bookhub-69762",
+    "storage_bucket": "bookhub-69762.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1001225593462:android:1086ec5897ef4060cff557",
+        "android_client_info": {
+          "package_name": "vn.edu.vlu.bookhub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBiHMxzTiiogi440IZXgi_MNfMfBOA8GeA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
